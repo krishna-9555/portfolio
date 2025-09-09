@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna - Web Developer Portfolio</title>
+    <!-- <script src="script.js"></script> -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Krishna</div>
+            <ul class="nav-links">
+                <li><a onclick="scrollToSection('hero')">Home</a></li>
+                <li><a onclick="scrollToSection('about')">About</a></li>
+                <li><a onclick="scrollToSection('skills')">Skills</a></li>
+                <li><a onclick="scrollToSection('projects')">Projects</a></li>
+                <li><a onclick="scrollToSection('certificates')">Certificates</a></li>
+                <li><a onclick="scrollToSection('contact')">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="floating-element">💻</div>
+        <div class="floating-element">🚀</div>
+        <div class="floating-element">⚡</div>
+        
+        <div class="hero-content">
+            <h1>Hi, I'm Krishna</h1>
+            <div class="animated-text">
+                I'm a <span class="typing-text" id="typingText">Web Developer</span>
+            </div>
+            <p>Passionate about creating amazing digital experiences</p>
+            <a href="#about" class="cta-button" onclick="scrollToSection('about')">Explore My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Hello! I'm Krishna, a passionate web developer with a strong foundation in modern web technologies. I believe in continuous learning and staying updated with the latest trends in web development.</p>
+                <br>
+                <p>As a fast learner and open-minded individual, I approach every project with enthusiasm and creativity. I enjoy solving complex problems and creating user-friendly, responsive web applications that make a difference.</p>
+                <br>
+                <p>My journey in web development has been exciting, and I'm always eager to take on new challenges and collaborate with like-minded professionals.</p>
+            </div>
+            <div class="about-image">
+                <div class="profile-card">
+                    <div class="profile-avatar"><img src="images/WhatsApp_Image_2025-09-05_at_14.51.50_582c2cc7-removebg-preview.png" alt=" notfound"></div>
+                    <h3>Krishna</h3>
+                    <p>Web Developer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <span class="skill-icon">🌐</span>
+                <h3>HTML & CSS</h3>
+                <p>Strong foundation in semantic HTML and modern CSS, including Flexbox and Grid layouts.</p>
+            </div>
+            <div class="skill-card">
+                <span class="skill-icon">⚡</span>
+                <h3>JavaScript</h3>
+                <p>Proficient in vanilla JavaScript and ES6+ features for dynamic web applications.</p>
+            </div>
+            <div class="skill-card">
+                <span class="skill-icon">⚛️</span>
+                <h3>React</h3>
+                <p>Experience building interactive user interfaces with React and component-based architecture.</p>
+            </div>
+            <div class="skill-card">
+                <span class="skill-icon">🚀</span>
+                <h3>Node.js</h3>
+                <p>Backend development skills with Node.js for building scalable server-side applications.</p>
+            </div>
+            <div class="skill-card">
+                <span class="skill-icon">🎨</span>
+                <h3>Figma</h3>
+                <p>UI/UX design skills using Figma for creating beautiful and functional designs.</p>
+            </div>
+            <div class="skill-card">
+                <span class="skill-icon">📚</span>
+                <h3>Git & GitHub</h3>
+                <p>Version control expertise for collaborative development and project management.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">🌐</span>
+                    <h3 class="project-title">E-Commerce Website</h3>
+                </div>
+                <p class="project-description">A fully responsive e-commerce platform built with React and Node.js, featuring user authentication, shopping cart, and payment integration.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">CSS</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link">🔗 Live Demo</a>
+                    <a href="#" class="project-link">💻 GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">📱</span>
+                    <h3 class="project-title">Task Management App</h3>
+                </div>
+                <p class="project-description">A modern task management application with drag-and-drop functionality, real-time updates, and collaborative features.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">Firebase</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link">🔗 Live Demo</a>
+                    <a href="#" class="project-link">💻 GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <span class="project-icon">🎵</span>
+                    <h3 class="project-title">Music Player</h3>
+                </div>
+                <p class="project-description">A sleek music player with playlist management, audio visualization, and responsive design for all devices.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">HTML</span>
+                    <span class="tech-tag">CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Web Audio API</span>
+                </div>
+                <div class="project-links">
+                    <a href="#" class="project-link">🔗 Live Demo</a>
+                    <a href="#" class="project-link">💻 GitHub</a>
+                </div>
+            </div>
+
+            <div class="add-project">
+                <div class="add-project-icon">➕</div>
+                <h3>Add New Project</h3>
+                <p>Showcase your latest work and achievements here. Click to add your next amazing project!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+        <h2>Certificates</h2>
+        <div class="certificates-grid">
+            <div class="certificate-card">
+                <div class="certificate-icon">🏆</div>
+                <h3 class="certificate-title">JavaScript Fundamentals</h3>
+                <p class="certificate-issuer">FreeCodeCamp</p>
+                <p class="certificate-date">2023</p>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">⚛️</div>
+                <h3 class="certificate-title">React Development</h3>
+                <p class="certificate-issuer">Coursera</p>
+                <p class="certificate-date">2023</p>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">🚀</div>
+                <h3 class="certificate-title">Node.js Backend</h3>
+                <p class="certificate-issuer">Udemy</p>
+                <p class="certificate-date">2023</p>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">🎨</div>
+                <h3 class="certificate-title">UI/UX Design</h3>
+                <p class="certificate-issuer">Google</p>
+                <p class="certificate-date">2023</p>
+            </div>
+
+            <div class="certificate-card">
+                <div class="certificate-icon">📱</div>
+                <h3 class="certificate-title">Responsive Web Design</h3>
+                <p class="certificate-issuer">FreeCodeCamp</p>
+                <p class="certificate-date">2022</p>
+            </div>
+
+            <div class="add-certificate">
+                <div class="upload-icon">📜</div>
+                <h3>Add Certificate</h3>
+                <p>Upload your latest certificates and achievements to showcase your continuous learning journey.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Let's Connect</h2>
+        <div class="contact-content">
+            <p>I'm always open to discussing new opportunities and interesting projects. Let's build something amazing together!</p>
+            <div class="contact-links">
+                <a href="mailto:krishnasaxena7376@gmail.com" class="contact-link">
+                    <span>📧</span>
+                    Email Me
+                </a>
+                <a href="https:www.linkedin.com/in/krishna-saxena-ab147426a" class="contact-link">
+                    <span>💼</span>
+                    LinkedIn
+                </a>
+                <a href="https://github.com/krishna" class="contact-link">
+                    <span>💻</span>
+                    GitHub
+                </a>
+            </div>
+        </div>
+
+    </section>
+    <script>
+    // Typing animation
+        const texts = ['Web Developer', 'Fast Learner', 'Open Minded', 'Programmer', 'Video Editor'];
+        let textIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typingElement = document.getElementById('typingText');
+
+        function typeText() {
+            const currentText = texts[textIndex];
+            
+            if (isDeleting) {
+                typingElement.textContent = currentText.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingElement.textContent = currentText.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 50 : 100;
+
+            if (!isDeleting && charIndex === currentText.length) {
+                typeSpeed = 2000; // Pause at end
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                textIndex = (textIndex + 1) % texts.length;
+                typeSpeed = 500; // Pause before next word
+            }
+
+            setTimeout(typeText, typeSpeed);
+        }
+
+        // Start typing animation when page loads
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(typeText, 1000);
+        });
+
+        // Smooth scrolling function
+        function scrollToSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            section.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'all 0.6s ease';
+                observer.observe(section);
+            });
+
+            // Animate skill cards on scroll
+            const skillCards = document.querySelectorAll('.skill-card');
+            skillCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = `all 0.6s ease ${index * 0.1}s`;
+                observer.observe(card);
+            });
+        });
+
+        // Add click effect to skill cards
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.addEventListener('click', () => {
+                card.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    card.style.transform = 'translateY(-10px)';
+                }, 150);
+            });
+        });
+
+        // Add hover effect to floating elements
+        document.querySelectorAll('.floating-element').forEach(element => {
+            element.addEventListener('mouseenter', () => {
+                element.style.transform = 'scale(1.2)';
+                element.style.opacity = '0.3';
+            });
+            
+            element.addEventListener('mouseleave', () => {
+                element.style.transform = 'scale(1)';
+                element.style.opacity = '0.1';
+            });
+        });</script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'979f14eae1fa461f',t:'MTc1NzAwNTYzMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+
+   
+</body>
+</html>
